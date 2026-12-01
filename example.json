@@ -1,0 +1,48 @@
+{
+  "request": {
+    "parts": [
+      {
+        "sku": "pin",
+        "per_kit": 2
+      },
+      {
+        "sku": "pin",
+        "per_kit": 1
+      },
+      {
+        "sku": "case",
+        "per_kit": 1
+      }
+    ],
+    "stock": [
+      {
+        "sku": "pin",
+        "units": 8
+      },
+      {
+        "sku": "case",
+        "units": 4
+      }
+    ]
+  },
+  "result": {
+    "kits": 2,
+    "limiting_skus": [
+      "pin"
+    ],
+    "components": [
+      {
+        "sku": "pin",
+        "per_kit": 3,
+        "used": 6,
+        "remaining": 2
+      },
+      {
+        "sku": "case",
+        "per_kit": 1,
+        "used": 2,
+        "remaining": 2
+      }
+    ]
+  }
+}
